@@ -6,6 +6,11 @@ tests:
         ☐ collapse function
         ☐ combination rules make sense check
 
+    ✔ tests failing on main @done(26-12-01 21:42)
+    ☐ Test that names are unique
+    ☐ test that names match tileset
+    ☐ test that no 0 or negative weights
+
 
 efficiency:
     ☐ Make collapse() function return whcih cells are affected for more efficiency
