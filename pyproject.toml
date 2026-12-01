@@ -6,6 +6,7 @@ dependencies = [
     "prek>=0.5.2",
     "pyqt6>=6.11.0",
     "ruff>=0.16.7",
+    "pytest>=9.2.0",
 ]
 
 [tool.ruff.lint.pycodestyle]
